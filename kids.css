@@ -1,0 +1,947 @@
+*{
+   margin: 0px;
+   padding: 0px;
+}
+body{
+  background-color: beige;
+}
+.bar{
+  display: none;
+}
+.logo{
+   display: flex;
+   justify-content: space-between;
+}
+.mob-i{
+  display: none;
+}
+.prof i{
+   margin-right:30px;
+   font-size:25px;
+   color: white;
+}
+#cart{
+   /* margin-left: 40px; */
+   font-size: 25px;
+ }
+header .logo{
+  margin-top: 10px;
+   background-color:#990011FF;
+   width: 100%;
+   height:80px;
+   display: flex;
+   align-items:center;
+   position: sticky;
+   border-bottom: 1px solid white;
+}
+.lo{
+   width:42%;
+   margin-left: 10px;
+   display: flex;
+}
+.lo1 h1{
+  margin-top: 10px;
+  margin-left: 10px;
+  font-family: Blackadder ITC;
+  font-size: 50px;
+}
+.lo img{
+  margin-left: -80px;
+  border-radius: 15px;
+}
+.lo h1{
+   /* margin-left: 0%; */
+   /* text-align: center; */
+   color: white;
+}
+.a .btn-search i{
+   font-size: 30px;
+   color:white;
+}
+.a{
+   display: flex;
+   align-items: center;
+   flex: 20%;
+   /* margin-left: 200px; */
+ }
+.toggle{
+   width: 100%;
+   height: 70px;
+   background-color:white;
+   display: flex;
+   flex: 70%;
+   /* align-items: center; */
+   /* justify-content: center; */
+   justify-content: space-evenly;
+   
+}
+
+.toggle li{
+   /* width:50%; */
+   list-style: none;
+   transform: translateY(35%);
+}
+.toggle li a{
+   font-size: 15px;
+   text-decoration: none;
+   color:#990011FF;
+   font-weight: bold;
+}
+.search{
+    width:150px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+}
+.btn-search{
+   width: 40px;
+   height: 30px;
+   background-color: transparent;
+   border: none;
+}
+.toggle li i{
+  font-size: 25px;
+}
+.toggle li a:after{
+ content:'';
+ background-color:#990011FF;
+ width:0%;
+ height: 3px;
+ position:absolute;
+ left: 0px; top: 30px;
+ transition:0.5s;
+}
+.toggle li a:not(:nth-last-child(odd)):hover:after{
+ width: 100%;
+ transition: 0.5s;
+}
+.drop1 ,.drop0 ,.drop2 ,.drop3 ,.drop4 ,.drop5 ,.drop6 ,.drop7{
+ display:none;
+ background-color: white;
+ margin-top: 30px;
+ width: 600px;
+ height: auto;
+}
+.drop1 h5 ,.drop0 h1 ,.drop2 h1,.drop3 h1 ,.drop4 h1,.drop5 h1,.drop6 h1,.drop7 h1{
+color: black;
+}
+.drop1 ,.drop0 ,.drop2 ,.drop3 ,.drop4 ,.drop5 ,.drop6 ,.drop7 li{
+ padding:10px;
+}
+.drop1 p,.drop0 ,.drop2 p,.drop3 p,.drop4 p,.drop5 p,.drop6 p,.drop7 p{
+ padding: 10px;
+ color: black;
+}
+.drop1 img{
+ float: right;
+ width: 60%;
+}
+.drop4 img{
+ float: right;
+ width: 60%;
+}
+.drop3 img{
+ float: right;
+ width: 60%;
+}
+.drop5 img{
+ float: right;
+ width: 60%;
+}
+
+.toggle .appli:hover .drop1{
+ color:#013564;
+ display: block;
+ flex-direction: column;
+ position:fixed;
+ transition: 0.5s;
+}
+.toggle .dinn:hover .drop2{
+ color:#013564;
+ display: flex;
+ flex-direction: column;
+ position:fixed;
+ transition: 0.5s;
+}
+.toggle .stor:hover .drop3{
+ color:#013564;
+ display: flex;
+ flex-direction: column;
+ position:fixed;
+ transition: 0.5s;
+}
+.toggle .drink:hover .drop4{
+ color:#013564;
+ display: flex;
+ flex-direction: column;
+ position:fixed;
+ transition: 0.5s;
+}
+.toggle .bott:hover .drop5{
+ color:#013564;
+ display: flex;
+ flex-direction: column;
+ position:fixed;
+ transition: 0.5s;
+}
+.toggle .lunch:hover .drop6{
+ color:#013564;
+ display: flex;
+ flex-direction: column;
+ position:fixed;
+ transition: 0.5s;
+}
+.toggle .home:hover .drop7{
+ color:#013564;
+ display: flex;
+ flex-direction: column;
+ position:fixed;
+ transition: 0.5s;
+}
+.sub-nav{
+  display:flex;
+  box-shadow: 0px 0px 10px 0px; 
+}
+form{
+   border: 1px solid black;
+   border-collapse: collapse;
+   border-radius: 10px;
+}
+.sec1{
+  width:100%;
+}
+.sec1 img{
+  width:100%;
+  /* backdrop-filter: blur(degree-of-blur); */
+}
+.sec{
+  width:100%;
+  display:flex;
+}
+.maincon{
+  width:100%;
+  display:flex;
+}
+.side{
+   width:20%;
+   flex: 15%;
+   height:500px;
+   background-color:white; 
+   position:sticky;
+   box-shadow: 3px 2px 5px;
+   border-radius: 20px;
+   border:2px solid #990011FF;
+   margin-top: 50px;
+   top: 10px; bottom: 0px;
+   }
+  .price{
+     padding: 20px;
+     /* border: 1px solid black; */
+  }
+  .price2{
+     /* border: 1px solid black; */
+     border-top: none;
+     padding: 20px;
+  }
+  .price2 li{
+     padding: 5px;
+     font-size:18px;
+     list-style: none;
+  }
+  .price2 li input[type=checkbox]{
+     width:15px;
+     height:15px;
+     accent-color:blue;
+     background-color: transparent;
+     border: 1px solid black;
+     outline: none;
+  }
+  .price2 li span{
+     margin-left: 20px;
+  }
+  .price2 h3{
+     margin-bottom: 15px;
+  }
+  .mainc{
+     width:70%;
+     margin-top: 50px;
+     margin-left: 30px;
+  } 
+  .secc{
+     width:70%;
+     
+  }
+  .ide2{
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: space-around;
+  }
+  .two-a{
+     background-color: white;
+     color: black;
+     width: 300px;
+     height: 370px;
+     text-align: center;
+     font-size: 18px;
+     border-radius: 5px;
+     box-shadow: 3px 2px 5px;
+     margin-bottom: 10px;
+     display:flex;
+     flex-direction: column;
+  }
+  .fre{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_7c0c8f5c-3b4d-49c5-8177-fcda338df67e.jpg?v=1717651409&width=480);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_ae27b50a-21f0-4f6f-a6ef-0a7e5519e9bc.jpg?v=1717651409&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre1{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_51a76e3a-6e9b-4ee3-8026-5498d56df429.jpg?v=1719865901&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre1:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_b4f02ca7-5a13-4c19-ad76-21430b7e1089.jpg?v=1719865901&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre2{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_1aa4f138-7f2e-44a6-9b3a-56d4d4d9562c.jpg?v=1719903024&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre2:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_74cf6f35-30eb-46d3-85e3-a4a2b4ee3737.jpg?v=1719903025&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre3{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_00c76c71-9f2c-41a3-9ed9-95160f39c3cf.jpg?v=1719906403&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre3:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_879cf013-439d-4268-9013-b93cea5a3d75.jpg?v=1719906403&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre4{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_702e8e4e-dc79-47cd-9b92-5da395d2e219.jpg?v=1719916068&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre4:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_0d845b95-bd21-4a1f-813d-d18e39a177a2.jpg?v=1719916067&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre5{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_97c6e756-f33e-414b-b2e0-049f1d4fe83f.jpg?v=1719918768&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre5:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_d2fa77be-e538-40b1-ac31-d885f7454b45.jpg?v=1719918768&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre6{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_9797813c-da2d-413c-976a-e6978978ee85.jpg?v=1717408882&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre6:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_1100e152-394d-4502-887c-b4678c556183.jpg?v=1717423096&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre7{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_d56d1602-5890-4b7b-8a62-b72cedcc97e5.jpg?v=1717423168&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre7:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_77b1a24f-c848-4c1c-bf27-9e62f0b43e1b.jpg?v=1717423168&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre8{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_3d91e81e-7d9a-4f6b-83eb-a88831059a19.jpg?v=1717414333&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre8:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_212f4338-c662-4fd8-acb1-248a610272e1.jpg?v=1717423302&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre9{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_7686a7a6-0ad8-4642-a1a2-3023582681ea.jpg?v=1717423390&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre9:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_0e418962-6f7d-4a63-95c8-26c41ea003cf.jpg?v=1717423390&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre10{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_c7e0b1fc-b78d-4456-ac56-b5060ce543df.jpg?v=1717423468&width=5000);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre10:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_51401946-96d5-43e3-bae5-4fe404595aef.jpg?v=1717423468&width=5000);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre11{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_12749e87-d018-4597-97c6-90a384e32e97.jpg?v=1717423571&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre11:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_5ba0ddd6-b1b1-427a-99b8-12f987140f2f.jpg?v=1717423571&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre12{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_3403c604-e47d-4610-98c1-131bad7df594.jpg?v=1717423652&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre12:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_cf7fa96f-ed31-4fd5-8f95-ce6d1951b499.jpg?v=1717423652&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre13{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_26ce00b7-1077-4bfd-9675-2dd77d601eb1.jpg?v=1717423753&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre13:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_6fa26a29-51fa-4d0a-b95b-c9f1111ab375.jpg?v=1717423753&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre14{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_ef480418-48fc-4585-a0a4-4db14ca9ca20.jpg?v=1717419412&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre14:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_9f1f6ee9-3e4b-4d18-a231-fe561cf8b555.jpg?v=1717437504&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre15{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_28fd2c34-127d-4fe9-bcbe-81b8f9c3d5c9.jpg?v=1717422446&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre15:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_8f2eda53-7432-4367-b406-4ce5df181b2a.jpg?v=1717422646&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre16{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_b005e56d-2e4d-4e93-8d0b-7a243747241b.jpg?v=1702621387&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre16:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_3c905ba1-0705-4889-9956-4d5d0c3f740f.jpg?v=1717575061&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre17{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_8adf1c93-a5b6-43ef-bfb5-eb09a8d01dda.jpg?v=1717575098&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre17:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_eedd338f-1334-40d2-8e98-b03013a8ec20.jpg?v=1717575098&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre18{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_5d9115ab-c208-4c99-aec9-0459fa3a79e4.jpg?v=1717761937&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre18:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_b5c75fe9-9fae-4618-b494-978323cd0c06.jpg?v=1717762084&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre19{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_e7bcb0d1-6657-4df7-83be-ca8569a9edaf.jpg?v=1717763822&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre19:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_e694e3f5-669e-4132-b16c-70f59a9ee89e.jpg?v=1717764119&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre20{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_b7f99264-447a-4049-bd65-cf1bc2c609f7.jpg?v=1717764501&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre20:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_40586979-c1a0-48d0-a6db-71b98b4cdf12.jpg?v=1717764501&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre21{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_c9907c34-4531-4455-977f-7ee9e66a3f87.jpg?v=1718199166&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre21:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_3f67e6b9-c116-4dda-b854-b7b5bea2faa2.jpg?v=1718199166&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre22{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/products/1_472d078e-f0dc-42e1-8c2c-cd95add49510.jpg?v=1718199437&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre22:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/products/3_6f7c7183-62e3-4fdd-929c-e1142db21e0d.jpg?v=1718199437&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre23{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/products/1_cc29cbe3-a22a-4513-a590-2e5cbd9fa63a.jpg?v=1615215618&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre23:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/products/2_3d068bc8-f78c-466f-998a-6d41309db1fc.jpg?v=1615215619&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre24{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/products/1_94429c34-fd79-4202-96fe-01cc916bf270.jpg?v=1615215574&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre24:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/products/2_fdf32d3a-5270-4782-a60f-56a09a2583ff.jpg?v=1615215575&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre25{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/products/1_a0a77349-dd13-4755-8e52-3efe0fc231df.jpg?v=1718256252&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre25:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/products/3_9ce64149-7fb4-4ae9-91c9-97661debeed2.jpg?v=1718256252&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .fre26{
+     margin-top: 30px;
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/1_c93e36b5-438d-4f40-b032-3da6fd7b6037.jpg?v=1717660494&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  
+  .fre26:hover{
+     width:100%;
+     background-image: url(https://www.specsmakers.in/cdn/shop/files/3_c45dafce-649e-4d74-bac2-e717e04a83c8.jpg?v=1717660494&width=740);
+     background-position: center;
+     background-size: cover;
+     border:2px 3px 4px 5px;
+     height:150px;
+  }
+  .free{
+     margin-top: 20px;
+     width:100%;
+     height:30%;
+  }
+  .two-a span{
+     background-color: rgb(231, 239, 107);
+     padding: 2px 2px;
+     border-radius: 4px;
+     color: rgb(6, 7, 6);
+  }
+  .two-a a{
+     text-decoration: none;
+     color:white;
+     background-color:#990011FF;
+     padding: 5px 3px;
+     border-radius: 5px;
+     box-shadow: 2px 3px 5px;
+  }
+  .two-a a:hover{
+   background-color: white;
+   color: #990011FF;
+  }
+  .ide3,.ide4,.ide5,.ide6,.ide7,.ide8,.ide9,.ide10{
+     display: flex;
+     flex-wrap: wrap;
+     margin-top: 30px;
+     justify-content: space-evenly;
+     width: 100%;
+  }
+  footer{
+     width:100%;
+     margin-top: 30px;
+     height:350px;
+     background-color:#013564;
+     display:flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     margin-top: 30px;
+     gap: 20px;
+  }
+  footer h3{
+     margin-bottom: 10px;
+     font-size: 18px;
+  }
+  .first{
+     width:20%;
+     float:left;
+     font-size: 25px;
+     margin-top: 30px;
+     color:white;
+  }
+  .second{
+     color:white;
+     width: 15%;
+     font-size: 20px;
+     margin-left:0px;
+     margin-top: 30px;
+  }
+  .second ol{
+     list-style: none;
+     text-align:left;
+     padding-left:0px;
+     font-size: 15px;
+  }
+  .second ol li{
+     font-size: 18px;
+  }
+  .third{
+     color:white;
+     width: 17%;
+     margin-top: 30px;
+  }
+  .third ol{
+     list-style: none;
+    
+  }
+  .third ol li{
+     font-size: 18px;
+  }
+  .four{
+     color:white;
+     margin-top: 30px;
+  }
+  .four ol{
+     list-style: none;
+     padding-top: 10px;
+     font-size: 17px;
+  }
+  .five{
+     color:white;
+     margin-top: 30px;
+     margin-left: 20px;
+  }
+  .five i{
+     font-size: 25px;
+     margin-top: 20px;
+  }
+  .container4{
+     display: flex;
+     margin-top: 80px;
+ }
+ .three-c{
+     font-size: 20px;
+     width: 400px;
+     margin-top: 80px;
+     margin-left: 15px;
+ }
+ .three-c a{
+   text-decoration: none;
+   color:#990011FF;
+   border: 2px solid #990011FF;
+   padding: 15px 20px;
+
+}
+.three-c a:hover{
+ color:white;
+ background-color: #990011FF;
+}
+  .container5{
+     display: flex;
+     justify-content: space-evenly;
+     text-align: center;
+     margin-top: 50px;
+     color:black;
+     
+     }
+     .container6{
+         padding: 10px 10px;
+         margin-top: 10px;
+         display: flex;
+         justify-content: space-evenly;
+         background-color:#990011FF;
+         color:white;
+         font-size: 20px;
+         height: 400px;
+     }
+     .four-b{
+         width: 500px;
+     }
+     .four-b img{
+         border-radius: 10px;
+     }
+     .four-b i{
+         font-size: 25px;
+         margin-top: 20px;
+         background-color: white;
+         color: black;
+     }
+     .four-c p{
+        padding: 5px;
+     }
+     .four-b,.four-c{
+         margin-top: 50px;
+     }
+     /* #icon1{
+         color: rgb(32, 151, 248);
+     }
+     #icon2{
+         color: rgb(4, 144, 1);
+     }
+     #icon3{
+         color: rgb(193, 10, 83);
+     }
+     #icon4{
+         color: rgb(43, 57, 204);
+     } */
+     #icon1:hover,#icon2:hover,#icon3:hover,#icon4:hover{
+     background-color:rgb(250, 250, 61);
+     border-radius: 10px;
+     }
